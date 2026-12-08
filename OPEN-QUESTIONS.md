@@ -58,13 +58,13 @@ than re-deciding it. No placeholder text exists on any live page, and
 - **Analytics is disclosed before it is switched on.** `analyticsUrl` is blank
   in all three `content.json` files, so nothing is sent yet. The policy
   describes what the client sends once the URL is set.
-- **Open: analytics and the consent form.** The client sends analytics whenever
-  Google's consent step ends with `CanRequestAds` true, which UMP reports after
-  any answer to the form, a refusal included. The policies therefore do not
-  promise that declining in the form stops analytics; they state legitimate
-  interest and an email objection route. Before `analyticsUrl` is set for EEA
-  and UK players, either gate analytics on the form's own purposes or add a
-  switch in Settings, then amend the three policies.
+- **Analytics follows the consent form.** Where the IAB TCF applies, the games
+  send analytics only when the form's answer grants purposes 1 and 10, and the
+  answer is read again when Privacy Options closes (`TcfConsent` in each game,
+  `docs/SPEC.md` section 4). UMP's `CanRequestAds` is true after any answer, a
+  refusal included, so it decides ads only. The policies name consent as the
+  GDPR basis. Outside the TCF regions there is no in-app switch; the policies
+  give the email route.
 - **Sylvanwick Match sells random items.** Its suitability page and EULA state
   the odds and the pity rule from `gacha.json`; a change there changes both.
 - **Max ad content rating** is not claimed on the three suitability pages: the
