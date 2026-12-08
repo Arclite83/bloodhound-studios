@@ -29,6 +29,9 @@ const SITE_BASE = '/bloodhound-studios';
 const TITLES = [
   { dir: 'gridinfect', name: 'Grid Infect', misspelt: /\bGridInfect\b|\bGrid-Infect\b/ },
   { dir: 'cryptogramjam', name: 'Cryptogram Jam', misspelt: /\bCryptogramJam\b|\bCryptogram-Jam\b/ },
+  { dir: 'crystalheist', name: 'Crystal Heist', misspelt: /\bCrystalHeist\b|\bCrystal-Heist\b/ },
+  { dir: 'mysticloom', name: 'Mystic Loom', misspelt: /\bMysticLoom\b|\bMystic-Loom\b/ },
+  { dir: 'sylvanwick', name: 'Sylvanwick Match', misspelt: /\bSylvanwickMatch\b|\bSylvan Wick\b|\bSylvanwick-Match\b/ },
 ];
 
 /* Paths already entered into store consoles. Renaming or moving any of these
@@ -44,6 +47,21 @@ const FROZEN = [
   'cryptogramjam/terms.html',
   'cryptogramjam/suitability.html',
   'cryptogramjam/notices.html',
+  'crystalheist/index.html',
+  'crystalheist/privacy.html',
+  'crystalheist/terms.html',
+  'crystalheist/suitability.html',
+  'crystalheist/notices.html',
+  'mysticloom/index.html',
+  'mysticloom/privacy.html',
+  'mysticloom/terms.html',
+  'mysticloom/suitability.html',
+  'mysticloom/notices.html',
+  'sylvanwick/index.html',
+  'sylvanwick/privacy.html',
+  'sylvanwick/terms.html',
+  'sylvanwick/suitability.html',
+  'sylvanwick/notices.html',
 ];
 
 const failures = [];
@@ -240,6 +258,27 @@ const SIBLINGS = {
     'cryptogramjam/terms.html',
     'cryptogramjam/suitability.html',
     'cryptogramjam/notices.html',
+  ],
+  crystalheist: [
+    'crystalheist/index.html',
+    'crystalheist/privacy.html',
+    'crystalheist/terms.html',
+    'crystalheist/suitability.html',
+    'crystalheist/notices.html',
+  ],
+  mysticloom: [
+    'mysticloom/index.html',
+    'mysticloom/privacy.html',
+    'mysticloom/terms.html',
+    'mysticloom/suitability.html',
+    'mysticloom/notices.html',
+  ],
+  sylvanwick: [
+    'sylvanwick/index.html',
+    'sylvanwick/privacy.html',
+    'sylvanwick/terms.html',
+    'sylvanwick/suitability.html',
+    'sylvanwick/notices.html',
   ],
 };
 
