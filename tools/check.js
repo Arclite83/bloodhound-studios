@@ -31,6 +31,7 @@ const TITLES = [
   { dir: 'cryptogramjam', name: 'Cryptogram Jam', misspelt: /\bCryptogramJam\b|\bCryptogram-Jam\b/ },
   { dir: 'crystalheist', name: 'Crystal Heist', misspelt: /\bCrystalHeist\b|\bCrystal-Heist\b/ },
   { dir: 'mysticloom', name: 'Mystic Loom', misspelt: /\bMysticLoom\b|\bMystic-Loom\b/ },
+  { dir: 'cephalo', name: 'Cephalo', misspelt: /\bCephalo App\b|\bCephallo\b/ },
   { dir: 'sylvanwick', name: 'Sylvanwick Match', misspelt: /\bSylvanwickMatch\b|\bSylvan Wick\b|\bSylvanwick-Match\b/ },
 ];
 
@@ -62,6 +63,11 @@ const FROZEN = [
   'sylvanwick/terms.html',
   'sylvanwick/suitability.html',
   'sylvanwick/notices.html',
+  'cephalo/index.html',
+  'cephalo/privacy.html',
+  'cephalo/terms.html',
+  'cephalo/suitability.html',
+  'cephalo/notices.html',
 ];
 
 const failures = [];
@@ -279,6 +285,13 @@ const SIBLINGS = {
     'sylvanwick/terms.html',
     'sylvanwick/suitability.html',
     'sylvanwick/notices.html',
+  ],
+  cephalo: [
+    'cephalo/index.html',
+    'cephalo/privacy.html',
+    'cephalo/terms.html',
+    'cephalo/suitability.html',
+    'cephalo/notices.html',
   ],
 };
 
@@ -500,23 +513,35 @@ function checkLicenceText() {
   for (const title of TITLES) checkNoticesPage(`${title.dir}/notices.html`);
 }
 
+const LICENCE_ANCHORS = {
+  'Apache License 2.0': 'apache',
+  'SIL Open Font License 1.1': 'ofl',
+  'MIT License': 'mit',
+};
+
 function checkNoticesPage(rel) {
   if (!fs.existsSync(path.join(ROOT, rel))) return;
-  const src = read(rel).replace(/\s+/g, ' ');
+  const raw = read(rel);
+  const src = raw.replace(/\s+/g, ' ');
+
+  /* Every licence a component cites must have its text on the page, whole.
+   * A licence no component cites need not be there: Cephalo ships nothing
+   * under Apache-2.0. */
+  let cited = 0;
   for (const [licence, markers] of Object.entries(LICENCE_MARKERS)) {
+    const anchor = LICENCE_ANCHORS[licence];
+    if (!new RegExp(`href=["']#${anchor}["']`).test(raw)) continue;
+    cited++;
+    if (!new RegExp(`id=["']${anchor}["']`).test(raw)) {
+      fail(rel, `no #${anchor} licence-text section to link component entries to`);
+    }
     for (const marker of markers) {
       if (!src.includes(marker.replace(/\s+/g, ' '))) {
         fail(rel, `${licence} text looks incomplete: missing "${marker}"`);
       }
     }
   }
-
-  /* Every licence a component cites must have its text on the page. */
-  for (const anchor of ['apache', 'ofl', 'mit']) {
-    if (!new RegExp(`id=["']${anchor}["']`).test(read(rel))) {
-      fail(rel, `no #${anchor} licence-text section to link component entries to`);
-    }
-  }
+  if (!cited) fail(rel, 'cites no licence text; a notices page with no licensed component is a mistake');
 }
 
 /* ------------------------------------------------------------------ run */

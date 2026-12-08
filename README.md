@@ -25,6 +25,8 @@ the content through Jekyll.
 /mysticloom/privacy.html, terms.html, suitability.html, notices.html
 /sylvanwick/index.html       Sylvanwick Match — game and support page
 /sylvanwick/privacy.html, terms.html, suitability.html, notices.html
+/cephalo/index.html          Cephalo — showcase app and support page
+/cephalo/privacy.html, terms.html, suitability.html, notices.html
 /tools/check.js                pre-merge checks, plain Node, no dependencies
 /OPEN-QUESTIONS.md             decision record for these pages
 ```
@@ -60,8 +62,8 @@ frozen paths exist, that no page carries a placeholder, that nothing off-origin
 is fetched, that every internal link and fragment resolves, that each page links
 its siblings and the root, that Grid Infect's level and world counts match the
 shipped game, that page metadata is present, that each title's legal pages agree
-with each other, and that each title's `notices.html` still reproduces the Apache 2.0, MIT and OFL 1.1 texts in
-full rather than naming them.
+with each other, and that each title's `notices.html` reproduces in full, rather than names, every licence
+text (Apache 2.0, MIT, OFL 1.1) its components cite.
 
 The check reports but does not block: there is deliberately no branch ruleset
 requiring it, so a red run will not stop a merge or a direct push to `main`.
