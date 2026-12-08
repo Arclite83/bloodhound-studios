@@ -69,3 +69,18 @@ than re-deciding it. No placeholder text exists on any live page, and
   the odds and the pity rule from `gacha.json`; a change there changes both.
 - **Max ad content rating** is not claimed on the three suitability pages: the
   games set none in code. Set it in AdMob and add the sentence then.
+
+## Cephalo (7 December 2026)
+
+- **The showcase app collects nothing.** No ads, purchases, analytics, crash
+  SDK, accounts or network calls; the privacy page says so and describes the
+  on-device settings, the Device report page and the escape room's
+  loopback-only listener. Adding any SDK or network call changes that page.
+- **Google Play only.** The pages name no App Store listing; add it when one
+  exists.
+- **Notices cite MIT and OFL only**, so `tools/check.js` now requires a licence
+  text only where a page cites it. The built-in Unity font is recorded as
+  Liberation Sans under OFL 1.1 from Unity's documentation, not read from the
+  engine binary.
+- **Confetti has no pages yet.** Its services are not deployed, so what they
+  store and for how long is not decided. Write its policy when M5 ships.

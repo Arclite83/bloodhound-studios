@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Third-party licence notices for the Cephalo app by Bloodhound Studios, reproducing in full the MIT License and the SIL Open Font License 1.1.">
+<title>Cephalo &#8211; Third-Party Notices</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<h1>Cephalo &ndash; Third-Party Notices</h1>
+<p class="meta">Generated 7 December 2026 from the Cephalo package lock file. Applies to the Cephalo app
+published by Bloodhound Studios (<code>com.bloodhoundstudios.<wbr>cephalo.app</code>).</p>
+
+<p>Cephalo includes the third-party components listed below. Each entry gives the component, the
+version the app is built against where it is known, and its licence. Where a licence requires its
+text to be reproduced with the distribution, as the MIT License and the SIL Open Font License do,
+the full text is at the bottom of this page. Anything that could not be established from the build
+is recorded under <a href="#limits">Scope and limits</a> rather than guessed at.</p>
+
+<h2>Fonts</h2>
+<p><strong>Liberation Sans</strong><br>
+SIL Open Font License 1.1 &middot; <a href="#ofl">licence text</a><br>
+<span class="meta">Copyright the Liberation Fonts project authors. The Unity engine's built-in runtime font, used for the app's menus. Glyphs it lacks are drawn from the device's own fonts, which are not distributed with the app. See <a href="#limits">Scope and limits</a>.</span></p>
+
+<h2>Unity engine and Unity packages</h2>
+<p>The app is built with the Unity engine and ships the Unity packages below. Unity's own packages
+are distributed under the <strong>Unity Companion License</strong> unless an individual package's
+own licence file states otherwise; those per-package licence files are part of the package
+distribution and are not reproduced here. Use of the engine itself is governed by the Unity
+software licence terms. See <a href="https://unity.com/legal">Unity's legal terms</a>.</p>
+<p class="meta">Universal Render Pipeline 17.6.0 &middot; Render Pipelines Core 17.6.0 &middot;
+Universal Render Pipeline Config 17.6.0 &middot; Shader Graph 17.6.0 &middot;
+Unity UI (uGUI, including TextMeshPro) 2.6.0 &middot; Burst 2.0.0 &middot; Collections 6.6.0 &middot;
+Mathematics 1.4.0 &middot; Input System 1.20.0 &middot; Timeline 6.6.0 &middot;
+XR Plugin Management 4.7.0 &middot; OpenXR Plugin 1.18.0 &middot; XR Interaction Toolkit 3.6.0 &middot;
+XR Core Utilities 2.6.0 &middot;
+and the built-in engine modules (Android JNI, Animation, Audio, Director, IMGUI, JSON Serialize,
+Particle System, Physics, Physics 2D, Physics Core 2D, UI, UI Elements, XR) at 1.0.0.</p>
+
+<h2>Build tooling</h2>
+<p>These run in the editor or during the build and are <strong>not distributed inside the app</strong>.
+They are listed for completeness.</p>
+<p><strong>Mono.Cecil</strong><br>
+version 1.11.6 &middot; MIT License &middot; <a href="#mit">licence text</a><br>
+<span class="meta">Copyright (c) Jb Evain. Unity's redistribution, used by the compiler and IL post-processing toolchain.</span></p>
+<p><strong>NUnit</strong><br>
+version 2.1.0 &middot; MIT License &middot; <a href="#mit">licence text</a><br>
+<span class="meta">Unity's redistribution of the NUnit framework. Used by the edit-mode test suites only.</span></p>
+<p><strong>Unity Test Framework</strong><br>
+version 1.8.0 and 6.6.0 &middot; Unity Companion License<br>
+<span class="meta">Editor test runner and its performance testing extension. Test-only.</span></p>
+
+<h2 id="limits">Scope and limits of this notice</h2>
+<p>The entries above were read from the project's package lock file. The two points below could not
+be determined from it, and are stated as unknown rather than guessed at.</p>
+<p><strong>The built-in font.</strong> The app bundles no font file of its own. Its menus use the
+runtime font built into the Unity engine, which Unity documents as Liberation Sans under the SIL
+Open Font License. The font's version and copyright line were not read from the engine binary.</p>
+<p><strong>Per-package Unity licence files.</strong> The package lock file records versions but not
+licences. The individual licence file inside each package was not available in the source tree at
+generation time, so "Unity Companion License" above is Unity's general policy for these packages
+rather than a per-package reading. The XR packages are part of the project; the phone app is built
+without a headset loader.</p>
+
+<h2 id="mit">MIT License</h2>
+<p>Applies to Mono.Cecil and NUnit, as marked above, each under its own copyright notice given in its entry. Reproduced in full as the licence requires.</p>
+<p class="meta">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+<p class="meta">The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+<p class="meta">THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+
+<h2 id="ofl">SIL Open Font License, Version 1.1</h2>
+<p>Applies to every font in the app, as marked above, each under its own copyright notice given in its entry. Reproduced in full as the licence requires.</p>
+<p class="meta">SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007</p>
+<p class="meta">PREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.</p>
+<p class="meta">The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.</p>
+<p class="meta">DEFINITIONS &quot;Font Software&quot; refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.</p>
+<p class="meta">&quot;Reserved Font Name&quot; refers to any names specified as such after the copyright statement(s).</p>
+<p class="meta">&quot;Original Version&quot; refers to the collection of Font Software components as distributed by the Copyright Holder(s).</p>
+<p class="meta">&quot;Modified Version&quot; refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.</p>
+<p class="meta">&quot;Author&quot; refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.</p>
+<p class="meta">PERMISSION &amp; CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:</p>
+<p class="meta">1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.</p>
+<p class="meta">2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.</p>
+<p class="meta">3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.</p>
+<p class="meta">4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.</p>
+<p class="meta">5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.</p>
+<p class="meta">TERMINATION This license becomes null and void if any of the above conditions are not met.</p>
+<p class="meta">DISCLAIMER THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.</p>
+
+<h2>Contact</h2>
+<p>Questions about any entry on this page, including a correction or an omission, go to
+Bloodhound Studios &ndash; <a href="mailto:bloodhoundstudios@gmail.com">bloodhoundstudios@gmail.com</a>.</p>
+
+<hr>
+<p class="meta"><a href="../index.html">Bloodhound Studios</a> &middot; <a href="index.html">Cephalo</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="suitability.html">Age suitability</a></p>
+</body>
+</html>
