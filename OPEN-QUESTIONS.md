@@ -48,3 +48,24 @@ than re-deciding it. No placeholder text exists on any live page, and
   on 17 September 2026. Regenerate and bump the "Generated" date whenever the
   dependency set moves; the three items under "Scope and limits of this notice"
   record what could not be read from the source tree.
+
+## Crystal Heist, Mystic Loom, Sylvanwick Match (7 December 2026)
+
+- **Pages written from the game repos**, in Cryptogram Jam's form. These three
+  differ from the first two titles in carrying the studio's own gameplay
+  analytics (Bloodhound Live), a daily reminder and the store review prompt,
+  and their privacy policies say so.
+- **Analytics is disclosed before it is switched on.** `analyticsUrl` is blank
+  in all three `content.json` files, so nothing is sent yet. The policy
+  describes what the client sends once the URL is set.
+- **Open: analytics and the consent form.** The client sends analytics whenever
+  Google's consent step ends with `CanRequestAds` true, which UMP reports after
+  any answer to the form, a refusal included. The policies therefore do not
+  promise that declining in the form stops analytics; they state legitimate
+  interest and an email objection route. Before `analyticsUrl` is set for EEA
+  and UK players, either gate analytics on the form's own purposes or add a
+  switch in Settings, then amend the three policies.
+- **Sylvanwick Match sells random items.** Its suitability page and EULA state
+  the odds and the pity rule from `gacha.json`; a change there changes both.
+- **Max ad content rating** is not claimed on the three suitability pages: the
+  games set none in code. Set it in AdMob and add the sentence then.

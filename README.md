@@ -19,6 +19,12 @@ the content through Jekyll.
 /cryptogramjam/terms.html      EULA
 /cryptogramjam/suitability.html  age suitability
 /cryptogramjam/notices.html    third-party licence notices
+/crystalheist/index.html     Crystal Heist — game and support page
+/crystalheist/privacy.html, terms.html, suitability.html, notices.html
+/mysticloom/index.html       Mystic Loom — game and support page
+/mysticloom/privacy.html, terms.html, suitability.html, notices.html
+/sylvanwick/index.html       Sylvanwick Match — game and support page
+/sylvanwick/privacy.html, terms.html, suitability.html, notices.html
 /tools/check.js                pre-merge checks, plain Node, no dependencies
 /OPEN-QUESTIONS.md             decision record for these pages
 ```
