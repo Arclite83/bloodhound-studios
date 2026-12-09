@@ -33,6 +33,7 @@ const TITLES = [
   { dir: 'mysticloom', name: 'Mystic Loom', misspelt: /\bMysticLoom\b|\bMystic-Loom\b/ },
   { dir: 'cephalo', name: 'Cephalo', misspelt: /\bCephalo App\b|\bCephallo\b/ },
   { dir: 'sylvanwick', name: 'Sylvanwick Match', misspelt: /\bSylvanwickMatch\b|\bSylvan Wick\b|\bSylvanwick-Match\b/ },
+  { dir: 'potionmaster', name: 'Potion Master', misspelt: /\bPotionMaster\b|\bPotion-Master\b/ },
 ];
 
 /* Paths already entered into store consoles. Renaming or moving any of these
@@ -68,6 +69,11 @@ const FROZEN = [
   'cephalo/terms.html',
   'cephalo/suitability.html',
   'cephalo/notices.html',
+  'potionmaster/index.html',
+  'potionmaster/privacy.html',
+  'potionmaster/terms.html',
+  'potionmaster/suitability.html',
+  'potionmaster/notices.html',
 ];
 
 const failures = [];
@@ -292,6 +298,13 @@ const SIBLINGS = {
     'cephalo/terms.html',
     'cephalo/suitability.html',
     'cephalo/notices.html',
+  ],
+  potionmaster: [
+    'potionmaster/index.html',
+    'potionmaster/privacy.html',
+    'potionmaster/terms.html',
+    'potionmaster/suitability.html',
+    'potionmaster/notices.html',
   ],
 };
 

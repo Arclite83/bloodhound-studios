@@ -84,3 +84,15 @@ than re-deciding it. No placeholder text exists on any live page, and
   engine binary.
 - **Confetti has no pages yet.** Its services are not deployed, so what they
   store and for how long is not decided. Write its policy when M5 ships.
+
+## Potion Master (9 December 2026)
+
+- **Pages follow Mystic Loom's**, the same mobile stack: AdMob with UMP
+  consent, Unity IAP (Remove Ads), Bloodhound Live analytics decided by the
+  consent form, saves on the device only. The store review prompt is in the
+  build (`com.google.android.play:review`), so the privacy page and notices
+  carry it. Potion Master has no notifications: no reminder text, and no
+  Mobile Notifications package in its notices.
+- **The game page mentions colour mixing on Easy** without addressing it to
+  children: the app is not directed at under-13s, and Play's Families policy
+  reads child-directed marketing copy as a target-audience signal.
