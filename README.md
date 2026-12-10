@@ -25,6 +25,8 @@ the content through Jekyll.
 /mysticloom/privacy.html, terms.html, suitability.html, notices.html
 /sylvanwick/index.html       Sylvanwick Match — game and support page
 /sylvanwick/privacy.html, terms.html, suitability.html, notices.html
+/potionmaster/index.html     Potion Master — game and support page
+/potionmaster/privacy.html, terms.html, suitability.html, notices.html
 /cephalo/index.html          Cephalo — showcase app and support page
 /cephalo/privacy.html, terms.html, suitability.html, notices.html
 /tools/check.js                pre-merge checks, plain Node, no dependencies
