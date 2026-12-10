@@ -4,38 +4,67 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
-<meta name="description" content="Privacy policy for the Cephalo showcase app (com.bloodhoundstudios.cephalo.app) by Bloodhound Studios. The app collects nothing, sends nothing and shares nothing; this page says what it stores on the device.">
+<meta name="description" content="Privacy policy for the Cephalo showcase app (com.bloodhoundstudios.cephalo.app) by Bloodhound Studios. What the app stores on the device, the device report it sends the studio when it starts, and how to turn that off.">
 <title>Cephalo &#8211; Privacy Policy</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <h1>Cephalo &ndash; Privacy Policy</h1>
-<p class="meta">Effective 7 December 2026. Applies to the Cephalo showcase app published by Bloodhound Studios
+<p class="meta">Effective 10 December 2026. Applies to the Cephalo showcase app published by Bloodhound Studios
 (<code>com.bloodhoundstudios.<wbr>cephalo.app</code>) on Google Play.</p>
 
 <h2>Summary</h2>
-<p>Cephalo collects no personal information, sends nothing off your device, and shares nothing with
-anyone. It has no accounts and no sign-in. It contains no advertising, no in-app purchases, no
-analytics and no crash-reporting SDK. Bloodhound Studios receives nothing from the app.</p>
+<p>Cephalo has no accounts and no sign-in, and never asks for your name, email address or contacts.
+It contains no advertising, no in-app purchases and no third-party analytics or crash-reporting SDK.
+One kind of data leaves your device: each time the app starts, it sends Bloodhound Studios a device
+report, which says what the device is and whether the app started properly on it. It is tied to a
+random identifier made on your device and carries nothing that names you. We share it with no
+one. You can turn it off in <strong>Settings &#9656; Send device report</strong>. The details are
+under Device report below.</p>
 
 <h2>Data stored on your device</h2>
 <p>The app saves your settings on your device: the language you picked, the graphics quality
 levels, and the result of the graphics self-test it runs on first launch. Things you make or record
 inside a scene, such as a builder layout or a session log from the escape room scene, are saved
-there too. None of it is sent anywhere. Uninstalling the app removes all of it.</p>
+there too. So are a record of the app's start-up stages, the random install identifier used for the
+device report, and any report waiting to be sent. Apart from the device report described below, none
+of it is sent anywhere. Uninstalling the app removes all of it.</p>
 <p>If your device backs apps up to your Google account, a copy of those files may travel with that
 backup under Google's terms. Bloodhound Studios has no access to it.</p>
 
-<h2>The Device report page</h2>
-<p><strong>Settings &#9656; Device report</strong> shows your device's model, graphics processor,
-graphics API, the features the renderer found missing, and the last errors the app logged. It is
-drawn on your screen and nowhere else. The app does not transmit it. If you choose to send us a
-screenshot of that page with a bug report, we use it only to fix the problem.</p>
+<h2>Device report (Bloodhound Studios)</h2>
+<p>Each time the app starts, it sends one report to a service run by Bloodhound Studios and hosted on
+Amazon Web Services. We use it to find out why the app fails to start, or draws wrongly, on a
+particular device. The report carries:</p>
+<ul>
+  <li>a random install identifier, made on your device the first time the app is opened. It is not
+  your advertising identifier and is not derived from your device, your store account or anything
+  else about you;</li>
+  <li>the app's version and build number and the platform;</li>
+  <li>the device model, the operating system version, the graphics processor and graphics API, the
+  screen size, the quality tier the app chose, and the graphics features the renderer found
+  missing;</li>
+  <li>the stages of this start-up with their timings, and whether the previous start-up finished;</li>
+  <li>how recent runs of the app ended, as the operating system records it: the reason (for example a
+  crash), and the stage the app was in;</li>
+  <li>the most recent error lines from the app's own log.</li>
+</ul>
+<p>When a report arrives, the service adds the time it was received and the country the request came
+from. Your IP address is used to deliver the request, as with any internet connection, and to work
+out that country; the address itself is not stored or logged. The report holds no name, account,
+email address, advertising identifier, contacts or location. It is not shared with anyone and is not
+used for advertising. Reports are deleted after 400 days.</p>
+<p><strong>Settings &#9656; Send device report</strong> turns this off. After that the app sends
+nothing and discards any report it was holding. To ask for the reports already sent from your
+install to be deleted, email the address below. Uninstalling the app deletes the install identifier,
+and a reinstall starts a new one.</p>
+<p><strong>Settings &#9656; Device report</strong> shows the same facts on your screen. If you choose
+to send us a screenshot of that page with a bug report, we use it only to fix the problem.</p>
 
 <h2>Network</h2>
-<p>The app makes no connection to any server. One scene, the escape room, opens a listener that
-can be reached only from the device itself, for a developer tool that watches the puzzle run. It
-accepts no connection from the network and sends nothing out.</p>
+<p>The device report is the only connection the app makes to a server. One scene, the escape room,
+opens a listener that can be reached only from the device itself, for a developer tool that watches
+the puzzle run. It accepts no connection from the network and sends nothing out.</p>
 
 <h2>Permissions</h2>
 <p>The app asks for no access to your location, camera, microphone, contacts, photos or files, and
@@ -45,18 +74,21 @@ does not read your advertising identifier.</p>
 <ul>
   <li>No advertising and no advertising SDK.</li>
   <li>No in-app purchases.</li>
-  <li>No analytics, tracking or crash-reporting SDK.</li>
+  <li>No third-party analytics, tracking or crash-reporting SDK.</li>
   <li>No account, login, or contact details are requested.</li>
-  <li>No data is collected, and none is shared with anyone.</li>
+  <li>No data is sold, and none is shared with anyone.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Cephalo is not directed at children under 13 (or the applicable age in your region) and does not
-collect personal information from anyone.</p>
+<p>Cephalo is not directed at children under 13 (or the applicable age in your region) and never
+asks anyone for a name, an account or contact details.</p>
 
 <h2>Your rights</h2>
-<p>Because Bloodhound Studios holds no data about you, there is nothing for us to access, correct or
-delete on request. If you have emailed us, you can ask us to delete that correspondence.</p>
+<p>The only data Bloodhound Studios holds from the app is the device reports, kept under a random
+install identifier that we cannot link to a person. You can stop them in Settings, and you can ask us
+to delete them by emailing the address below. Depending on where you live, you may also have the right to
+access or object to this processing, and to complain to your data protection authority. If you have
+emailed us, you can ask us to delete that correspondence.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version is published at this address with a new effective date.</p>

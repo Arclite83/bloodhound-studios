@@ -72,10 +72,15 @@ than re-deciding it. No placeholder text exists on any live page, and
 
 ## Cephalo (7 December 2026)
 
-- **The showcase app collects nothing.** No ads, purchases, analytics, crash
-  SDK, accounts or network calls; the privacy page says so and describes the
-  on-device settings, the Device report page and the escape room's
-  loopback-only listener. Adding any SDK or network call changes that page.
+- **The showcase app sends one device report per launch** (10 December 2026;
+  before that it sent nothing). It goes to Bloodhound Live as a `device` event:
+  install id, build, device and GPU facts, start-up stages, how recent runs
+  ended, recent error lines. The privacy page lists it, the 400-day retention
+  and the switch, **Settings, Send device report**, which is on by default.
+  There is no consent form in the app: it has no ads SDK and so no UMP. That is
+  acceptable on Internal testing; decide the default, or add a first-run
+  question, before a public release in a TCF region. No ads, purchases,
+  third-party SDK or accounts. Adding any SDK or network call changes that page.
 - **Google Play only.** The pages name no App Store listing; add it when one
   exists.
 - **Notices cite MIT and OFL only**, so `tools/check.js` now requires a licence
