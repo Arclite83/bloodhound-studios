@@ -10,7 +10,7 @@
 </head>
 <body>
 <h1>Crystal Heist &ndash; Privacy Policy</h1>
-<p class="meta">Effective 7 December 2026. Applies to the Crystal Heist app published by Bloodhound Studios
+<p class="meta">Effective 11 December 2026. Applies to the Crystal Heist app published by Bloodhound Studios
 (<code>com.bloodhoundstudios.<wbr>crystalheist.app</code>) on Google Play and the Apple App Store.</p>
 
 <h2>Summary</h2>
@@ -31,7 +31,8 @@ required, ads are non-personalised until you give it. On iOS the app never asks 
 track you, so the IDFA is not made available to the ad SDK.</p>
 <p><strong>Gameplay analytics.</strong> The app sends Bloodhound Studios a record of how the game is
 played, tied to a random identifier made on your device when the game is first opened. It carries no
-advertising identifier, no device model and nothing that names you. It is used to balance the game
+advertising identifier and nothing that names you. Once each time the app starts it includes a device
+report: the device model and how the start-up went. It is used to balance the game
 and is not shared with anyone. The details are under Gameplay analytics below.</p>
 <p>The one in-app purchase (Remove Ads) is handled by the app store you installed from. Nothing else leaves your device.</p>
 
@@ -78,11 +79,16 @@ Services. Each batch carries:</p>
   store account or anything else about you;</li>
   <li>the game, its build number and the platform (Android or iOS);</li>
   <li>gameplay events, each with its time and session number: sessions started, levels started and finished (level number, attempt, result, shots left, score, time taken, boosters used), coins and boosters earned and spent, tutorial steps, daily bonus claims, and whether an ad was shown or a purchase completed.</li>
+  <li>a device report, once each time the app starts: the device model, the operating system version,
+  the graphics processor and graphics API, the screen size, the stages of the start-up with their
+  timings, how recent runs of the app ended as the operating system records it (for example a
+  crash), and the most recent error lines from the app's own log. We use it to find out why the app
+  fails to start, or draws wrongly, on a particular device.</li>
 </ul>
 <p>When a batch arrives, the service adds the time it was received and the country the request came
 from. Your IP address is used to deliver the request, as with any internet connection, and to work
-out that country; the address itself is not stored or logged. No advertising identifier, device
-model, name, email address or precise location is sent or kept.</p>
+out that country; the address itself is not stored or logged. No advertising identifier, name,
+email address or precise location is sent or kept.</p>
 <p>The events are used to see how hard levels are, where players stop, and how the in-game economy
 and ads behave, so the game can be balanced. They are not used for advertising, are not sold, and
 are not shared with anyone outside Bloodhound Studios; Amazon Web Services stores them on our behalf.
