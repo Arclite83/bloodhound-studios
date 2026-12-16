@@ -32,6 +32,7 @@ const TITLES = [
   { dir: 'crystalheist', name: 'Crystal Heist', misspelt: /\bCrystalHeist\b|\bCrystal-Heist\b/ },
   { dir: 'mysticloom', name: 'Mystic Loom', misspelt: /\bMysticLoom\b|\bMystic-Loom\b/ },
   { dir: 'cephalo', name: 'Cephalo', misspelt: /\bCephalo App\b|\bCephallo\b/ },
+  { dir: 'ultimate', name: 'Ultimate Tic-Tac-Toe', misspelt: /\bUltimate Tic Tac Toe\b|\bUltimateTicTacToe\b|\bUltimate tic-tac-toe app\b/ },
   { dir: 'sylvanwick', name: 'Sylvanwick Match', misspelt: /\bSylvanwickMatch\b|\bSylvan Wick\b|\bSylvanwick-Match\b/ },
 ];
 
@@ -68,6 +69,11 @@ const FROZEN = [
   'cephalo/terms.html',
   'cephalo/suitability.html',
   'cephalo/notices.html',
+  'ultimate/index.html',
+  'ultimate/privacy.html',
+  'ultimate/terms.html',
+  'ultimate/suitability.html',
+  'ultimate/notices.html',
 ];
 
 const failures = [];
@@ -292,6 +298,13 @@ const SIBLINGS = {
     'cephalo/terms.html',
     'cephalo/suitability.html',
     'cephalo/notices.html',
+  ],
+  ultimate: [
+    'ultimate/index.html',
+    'ultimate/privacy.html',
+    'ultimate/terms.html',
+    'ultimate/suitability.html',
+    'ultimate/notices.html',
   ],
 };
 

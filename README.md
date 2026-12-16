@@ -27,6 +27,8 @@ the content through Jekyll.
 /sylvanwick/privacy.html, terms.html, suitability.html, notices.html
 /cephalo/index.html          Cephalo — showcase app and support page
 /cephalo/privacy.html, terms.html, suitability.html, notices.html
+/ultimate/index.html         Ultimate Tic-Tac-Toe — game and support page
+/ultimate/privacy.html, terms.html, suitability.html, notices.html
 /tools/check.js                pre-merge checks, plain Node, no dependencies
 /OPEN-QUESTIONS.md             decision record for these pages
 ```
